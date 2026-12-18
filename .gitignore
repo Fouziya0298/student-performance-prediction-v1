@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+app_backup.py
+
+# Temporarily exclude data and model until source permissions are verified
+*.csv
+*.pkl
